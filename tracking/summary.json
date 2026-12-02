@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "mode": "actual",
   "inception": "2026-11-13",
-  "trading_days": 11,
-  "nav": 96.02816909069999,
+  "trading_days": 13,
+  "nav": 97.00712740399999,
   "net_contributions": 100.01743635999999,
   "cash": 0.228701864,
-  "total_return": -0.04446818208175174,
-  "benchmark_return": -0.02809886904907022,
-  "day_return": -0.0006418387604449904,
-  "benchmark_day_return": 0.00650669847760188,
+  "total_return": -0.034727021486570475,
+  "benchmark_return": -0.019606398440729533,
+  "day_return": 0.006078769168738729,
+  "benchmark_day_return": 0.000536890988930061,
   "max_drawdown": -0.09063484363059193,
   "benchmark_max_drawdown": -0.08572305896527621,
-  "volatility": 0.2877352320447859,
-  "benchmark_volatility": 0.36416012272745757,
+  "volatility": 0.26685651606947386,
+  "benchmark_volatility": 0.3332153053373523,
   "sharpe": null,
   "beta": null,
   "tracking_error": null,
-  "days_beat_benchmark": 0.4,
+  "days_beat_benchmark": 0.4166666666666667,
   "dividends_received": 0.228701864,
   "positions": 15,
   "best": {
-    "ticker": "COST",
-    "return_pct": 0.002466124661246693
+    "ticker": "VRT",
+    "return_pct": 0.04328404994514394
   },
   "worst": {
-    "ticker": "CEG",
-    "return_pct": -0.13264583709590042
+    "ticker": "ADBE",
+    "return_pct": -0.08599093531108364
   },
-  "excess_return": -0.01636931303268152
+  "excess_return": -0.015120623045840942
 }
