@@ -4,7 +4,7 @@
 
 **A $100, 15-stock US equity fund picked by written rules from Bloomberg data, tracked daily against the S&P 500 Total Return.**
 
-[![daily update](https://github.com/robcarlson006/15-stock-fund/actions/workflows/daily-update.yml/badge.svg)](https://github.com/robcarlson006/15-stock-fund/actions/workflows/daily-update.yml) ![fund](https://img.shields.io/badge/fund-%E2%88%923.47%25-2a78d6?style=flat-square) ![vs S&P 500 Total Return](https://img.shields.io/badge/vs_S%26P_500_Total_Return-%E2%88%921.51_pts-d73a49?style=flat-square) ![as of](https://img.shields.io/badge/as_of-2026--12--02-555?style=flat-square) ![holdings](https://img.shields.io/badge/holdings-15-555?style=flat-square)
+[![daily update](https://github.com/robcarlson006/15-stock-fund/actions/workflows/daily-update.yml/badge.svg)](https://github.com/robcarlson006/15-stock-fund/actions/workflows/daily-update.yml) ![fund](https://img.shields.io/badge/fund-%E2%88%923.86%25-2a78d6?style=flat-square) ![vs S&P 500 Total Return](https://img.shields.io/badge/vs_S%26P_500_Total_Return-%E2%88%921.90_pts-d73a49?style=flat-square) ![as of](https://img.shields.io/badge/as_of-2026--12--03-555?style=flat-square) ![holdings](https://img.shields.io/badge/holdings-15-555?style=flat-square)
 
 </div>
 
@@ -12,38 +12,38 @@
 
 | NAV | Since inception | S&P 500 Total Return | Excess return | Last session |
 |:--:|:--:|:--:|:--:|:--:|
-| **$97.01** | **−3.47%** | −1.96% | **−1.51 pts** | +0.61% vs +0.05% |
+| **$96.61** | **−3.86%** | −1.97% | **−1.90 pts** | −0.50% vs +0.07% |
 
 | Max drawdown | Volatility | Sharpe | Beta | Tracking error | Days beating index | Dividends | Days tracked |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| −9.06% | 26.7% | _20d+_ | _20d+_ | _20d+_ | 42% | $0.23 | 13 |
+| −9.06% | 25.6% | _20d+_ | _20d+_ | _20d+_ | 38% | $0.23 | 14 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/performance-dark.png">
   <img alt="Cumulative return of the fund vs the S&P 500 Total Return" src="assets/charts/performance-light.png" width="100%">
 </picture>
 
-<sub>Updated automatically after every US market close. Time-weighted returns, dividends included; benchmark is the S&P 500 Total Return index (^SP500TR). Data as of 2 Dec 2026.</sub>
+<sub>Updated automatically after every US market close. Time-weighted returns, dividends included; benchmark is the S&P 500 Total Return index (^SP500TR). Data as of 3 Dec 2026.</sub>
 
 ## Holdings
 
 | | Ticker | Company | Sector | Weight | Target | Price | Return | P&L |
 |--:|:--|:--|:--|--:|--:|--:|--:|--:|
-| 1 | **VRT** | Vertiv | Industrials | 8.6% | 8% | $199.59 | +4.3% | +$0.35 |
-| 2 | **COST** | Costco | Cons. Staples | 8.1% | 8% | $1,089.23 | +1.1% | +$0.09 |
-| 3 | **LLY** | Eli Lilly | Health Care | 8.1% | 8% | $1,414.00 | −2.2% | −$0.18 |
-| 4 | **NFLX** | Netflix | Comm. Services | 8.0% | 8% | $60.32 | −2.9% | −$0.24 |
-| 5 | **BKNG** | Booking Holdings | Cons. Discretionary | 7.8% | 8% | $151.37 | −6.0% | −$0.48 |
-| 6 | **NVO** | Novo Nordisk (ADR) | Health Care | 7.1% | 7% | $41.16 | −2.0% | −$0.14 |
-| 7 | **PGR** | Progressive | Financials | 7.0% | 7% | $230.09 | −3.7% | −$0.26 |
-| 8 | **FICO** | Fair Isaac | Technology | 6.9% | 7% | $696.08 | −4.7% | −$0.33 |
-| 9 | **ISRG** | Intuitive Surgical | Health Care | 6.8% | 7% | $416.72 | −6.2% | −$0.44 |
-| 10 | **ADBE** | Adobe | Technology | 6.6% | 7% | $221.83 | −8.6% | −$0.60 |
-| 11 | **VST** | Vistra | Utilities | 5.4% | 5% | $134.04 | +3.9% | +$0.19 |
-| 12 | **WPC** | W. P. Carey | Real Estate | 5.1% | 5% | $65.39 | −1.4% | −$0.07 |
-| 13 | **CEG** | Constellation Energy | Utilities | 4.9% | 5% | $261.13 | −5.5% | −$0.28 |
-| 14 | **JPM** | JPMorgan Chase | Financials | 4.9% | 5% | $326.19 | −5.6% | −$0.28 |
-| 15 | **FCX** | Freeport-McMoRan | Materials | 4.8% | 5% | $52.90 | −7.2% | −$0.36 |
+| 1 | **VRT** | Vertiv | Industrials | 8.9% | 8% | $205.57 | +7.5% | +$0.60 |
+| 2 | **COST** | Costco | Cons. Staples | 8.2% | 8% | $1,095.26 | +1.6% | +$0.13 |
+| 3 | **LLY** | Eli Lilly | Health Care | 8.0% | 8% | $1,390.83 | −3.8% | −$0.30 |
+| 4 | **NFLX** | Netflix | Comm. Services | 8.0% | 8% | $59.78 | −3.8% | −$0.31 |
+| 5 | **BKNG** | Booking Holdings | Cons. Discretionary | 7.6% | 8% | $147.92 | −8.1% | −$0.65 |
+| 6 | **NVO** | Novo Nordisk (ADR) | Health Care | 7.2% | 7% | $41.59 | −1.0% | −$0.07 |
+| 7 | **PGR** | Progressive | Financials | 6.9% | 7% | $228.31 | −4.4% | −$0.31 |
+| 8 | **ISRG** | Intuitive Surgical | Health Care | 6.8% | 7% | $419.00 | −5.7% | −$0.40 |
+| 9 | **FICO** | Fair Isaac | Technology | 6.6% | 7% | $663.08 | −9.2% | −$0.64 |
+| 10 | **ADBE** | Adobe | Technology | 6.5% | 7% | $217.81 | −10.3% | −$0.72 |
+| 11 | **VST** | Vistra | Utilities | 5.4% | 5% | $133.76 | +3.6% | +$0.18 |
+| 12 | **WPC** | W. P. Carey | Real Estate | 5.1% | 5% | $65.66 | −1.0% | −$0.05 |
+| 13 | **CEG** | Constellation Energy | Utilities | 4.9% | 5% | $263.50 | −4.7% | −$0.23 |
+| 14 | **FCX** | Freeport-McMoRan | Materials | 4.9% | 5% | $53.83 | −5.6% | −$0.28 |
+| 15 | **JPM** | JPMorgan Chase | Financials | 4.8% | 5% | $320.94 | −7.1% | −$0.36 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/holdings-dark.png">
