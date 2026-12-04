@@ -3,16 +3,16 @@
   "mode": "actual",
   "inception": "2026-11-13",
   "trading_days": 14,
-  "nav": 96.61350943800001,
+  "nav": 96.608934024,
   "net_contributions": 100.01743635999999,
   "cash": 0.228701864,
-  "total_return": -0.03864373149134015,
+  "total_return": -0.038689259316128766,
   "benchmark_return": -0.01969359579107499,
-  "day_return": -0.005000277021609545,
+  "day_return": -0.005047398130127334,
   "benchmark_day_return": 0.0007076708456803527,
   "max_drawdown": -0.09063484363059193,
   "benchmark_max_drawdown": -0.08572305896527621,
-  "volatility": 0.25641983247489125,
+  "volatility": 0.2564279946128869,
   "benchmark_volatility": 0.3190944535482017,
   "sharpe": null,
   "beta": null,
@@ -22,11 +22,11 @@
   "positions": 15,
   "best": {
     "ticker": "VRT",
-    "return_pct": 0.07452588683976794
+    "return_pct": 0.074343033279348
   },
   "worst": {
     "ticker": "ADBE",
     "return_pct": -0.10255459414915534
   },
-  "excess_return": -0.018950135700265158
+  "excess_return": -0.018995663525053774
 }
