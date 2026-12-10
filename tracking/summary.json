@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "mode": "actual",
   "inception": "2026-11-13",
-  "trading_days": 17,
-  "nav": 94.82903710400001,
+  "trading_days": 18,
+  "nav": 95.1975819107,
   "net_contributions": 100.01743635999999,
   "cash": 0.228701864,
-  "total_return": -0.05640018888793297,
-  "benchmark_return": -0.03915164564589502,
-  "day_return": 0.0042770893668850896,
-  "benchmark_day_return": 0.004801994742209992,
+  "total_return": -0.052732970274218194,
+  "benchmark_return": -0.03900911060934997,
+  "day_return": 0.0038864130434626,
+  "benchmark_day_return": 0.0001483429054118801,
   "max_drawdown": -0.09063484363059193,
   "benchmark_max_drawdown": -0.08572305896527621,
-  "volatility": 0.23633534189593586,
-  "benchmark_volatility": 0.2933513634676521,
+  "volatility": 0.23059974674174072,
+  "benchmark_volatility": 0.2841969978260764,
   "sharpe": null,
   "beta": null,
   "tracking_error": null,
-  "days_beat_benchmark": 0.375,
+  "days_beat_benchmark": 0.4117647058823529,
   "dividends_received": 0.228701864,
   "positions": 15,
   "best": {
     "ticker": "VST",
-    "return_pct": 0.01534051289997698
+    "return_pct": 0.061749438289300476
   },
   "worst": {
-    "ticker": "CEG",
-    "return_pct": -0.13112877009210766
+    "ticker": "ADBE",
+    "return_pct": -0.142562834775443
   },
-  "excess_return": -0.01724854324203795
+  "excess_return": -0.013723859664868221
 }
