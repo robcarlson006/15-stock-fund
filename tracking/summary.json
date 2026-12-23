@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "mode": "actual",
   "inception": "2026-11-13",
-  "trading_days": 26,
+  "trading_days": 27,
   "nav": 94.85548817659998,
   "net_contributions": 100.01743635999999,
   "cash": 0.249575024,
   "total_return": -0.056136986520058385,
-  "benchmark_return": -0.026531431296265895,
-  "day_return": 0.00643074874915639,
-  "benchmark_day_return": 0.006613848038280912,
+  "benchmark_return": -0.030643354172718684,
+  "day_return": 0.0,
+  "benchmark_day_return": -0.004223991414461614,
   "max_drawdown": -0.09856707871820447,
   "benchmark_max_drawdown": -0.08705126945623998,
-  "volatility": 0.22998025930606386,
-  "benchmark_volatility": 0.2853826153052991,
-  "sharpe": -2.418919331649425,
-  "beta": 0.7467566232268092,
-  "tracking_error": 0.11268364263922863,
-  "days_beat_benchmark": 0.44,
+  "volatility": 0.22543849797629842,
+  "benchmark_volatility": 0.279805778430743,
+  "sharpe": -2.372742029281806,
+  "beta": 0.744845021737626,
+  "tracking_error": 0.11173208659879835,
+  "days_beat_benchmark": 0.46153846153846156,
   "dividends_received": 0.249575024,
   "positions": 15,
   "best": {
@@ -28,5 +28,5 @@
     "ticker": "ADBE",
     "return_pct": -0.165183353934899
   },
-  "excess_return": -0.02960555522379249
+  "excess_return": -0.0254936323473397
 }
