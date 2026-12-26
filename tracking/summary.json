@@ -3,30 +3,30 @@
   "mode": "actual",
   "inception": "2026-11-13",
   "trading_days": 29,
-  "nav": 95.60398825939998,
+  "nav": 96.36177143789999,
   "net_contributions": 100.01743635999999,
   "cash": 0.258523502,
-  "total_return": -0.04868900899843842,
+  "total_return": -0.0411486596926417,
   "benchmark_return": -0.0156259607339444,
-  "day_return": 0.0,
+  "day_return": 0.007926271615823488,
   "benchmark_day_return": 0.00715995658656432,
   "max_drawdown": -0.09856707871820447,
   "benchmark_max_drawdown": -0.08705126945623998,
-  "volatility": 0.21868834694345482,
+  "volatility": 0.22054478295218355,
   "benchmark_volatility": 0.2717150444142105,
-  "sharpe": -1.9468736794547705,
-  "beta": 0.7423188606640543,
-  "tracking_error": 0.10974626683634316,
-  "days_beat_benchmark": 0.42857142857142855,
+  "sharpe": -1.6070302701384525,
+  "beta": 0.7499158168589971,
+  "tracking_error": 0.10834158450085714,
+  "days_beat_benchmark": 0.4642857142857143,
   "dividends_received": 0.258523502,
   "positions": 15,
   "best": {
     "ticker": "VST",
-    "return_pct": 0.1478345084062911
+    "return_pct": 0.15418765011234226
   },
   "worst": {
     "ticker": "ADBE",
-    "return_pct": -0.1550885867325917
+    "return_pct": -0.13761845900288414
   },
-  "excess_return": -0.03306304826449402
+  "excess_return": -0.0255226989586973
 }
