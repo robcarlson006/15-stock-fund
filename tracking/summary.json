@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "mode": "actual",
   "inception": "2026-11-13",
-  "trading_days": 29,
-  "nav": 96.36177143789999,
+  "trading_days": 30,
+  "nav": 96.255798722,
   "net_contributions": 100.01743635999999,
   "cash": 0.258523502,
-  "total_return": -0.0411486596926417,
-  "benchmark_return": -0.0156259607339444,
-  "day_return": 0.007926271615823488,
-  "benchmark_day_return": 0.00715995658656432,
+  "total_return": -0.04220314508825529,
+  "benchmark_return": -0.01716084378833227,
+  "day_return": -0.0010997381463486722,
+  "benchmark_day_return": -0.0015592477992737441,
   "max_drawdown": -0.09856707871820447,
   "benchmark_max_drawdown": -0.08705126945623998,
-  "volatility": 0.22054478295218355,
-  "benchmark_volatility": 0.2717150444142105,
-  "sharpe": -1.6070302701384525,
-  "beta": 0.7499158168589971,
-  "tracking_error": 0.10834158450085714,
-  "days_beat_benchmark": 0.4642857142857143,
+  "volatility": 0.21657256467529404,
+  "benchmark_volatility": 0.26683994931829447,
+  "sharpe": -1.6241994213239663,
+  "beta": 0.7497547993817881,
+  "tracking_error": 0.10647447960469786,
+  "days_beat_benchmark": 0.4827586206896552,
   "dividends_received": 0.258523502,
   "positions": 15,
   "best": {
     "ticker": "VST",
-    "return_pct": 0.15418765011234226
+    "return_pct": 0.148376849771442
   },
   "worst": {
     "ticker": "ADBE",
-    "return_pct": -0.13761845900288414
+    "return_pct": -0.14606510094767197
   },
-  "excess_return": -0.0255226989586973
+  "excess_return": -0.02504230129992302
 }
